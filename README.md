@@ -438,7 +438,7 @@ can produce files that behave unpredictably in any photo application. Work on co
 
 ## License
 
-[MIT](LICENSE). The license covers this project's own source code; it makes no claim over any
+[MITNC-1.0 (MIT + NO CLAUDE)](LICENSE). The license covers this project's own source code; it makes no claim over any
 third-party format, trademark or metadata structure described above.
 
 ## Why "Shalielie"?

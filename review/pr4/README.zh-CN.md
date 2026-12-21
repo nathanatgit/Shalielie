@@ -280,7 +280,7 @@ Apple、iPhone、Apple Photos 和 Photographic Styles 是 Apple Inc. 的商标�
 
 ## 许可证
 
-[MIT](LICENSE)。许可证仅涵盖本项目自身的源代码，不对上文提到的任何第三方格式、商标或元数据结构主张权利。
+[MITNC-1.0（MIT + NO CLAUDE）](LICENSE)。许可证仅涵盖本项目自身的源代码，不对上文提到的任何第三方格式、商标或元数据结构主张权利。
 
 ## Why Shalielie？
 

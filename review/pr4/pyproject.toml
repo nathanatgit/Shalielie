@@ -3,7 +3,7 @@ name = "photographic-style-port"
 version = "0.6.0"
 description = "Experimental HEIC Photographic Style porter (pre-iPhone 16 photos -> iPhone 16/17 styles, plus iOS 27 Texture/Grain)"
 readme = "README.md"
-license = "MIT"
+license = "LicenseRef-MITNC-1.0"
 license-files = ["LICENSE"]
 requires-python = ">=3.12"
 
